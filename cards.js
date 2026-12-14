@@ -40,11 +40,25 @@ const artifacts = [
   {
     number: 5,
     name: "The Moonshot",
-    status: "progress",
+    status: "built",
+    id: "moonshot",
     title: "HuskyHub",
     live: "https://huskyhub.app",
     code: "https://github.com/zainasuw/moonshot",
-    reflection: "Week 2. Added UW Tacoma as a second campus. The new design is live, with Explore, Rooms, Buses, Food and Saved. The Sunday after launch, every Seattle photo disappeared because the libraries were closed. Fixed the same day. Bus times now only count down when they’re live. Bus cards got shorter, and the mountain welcome page is live.\n\nThis week I learned that so much goes into the back end, and that it all needs to connect properly with the front end.\n\nNext: room photos if UW says yes, a better bus banner, and testing on real phones.\n\nThis week I turned my earlier campus app into a project real students can use. Instead of polishing the old interface, I redesigned it from scratch. My first round of four designs all failed for the same reason: they were crowded dashboards in different styles. Researching apps like Transit and Apple Weather taught me to lead with one clear answer. I rebuilt the Now and Rooms screens around that idea and put the app live on huskyhub.app.\n\nThe biggest lessons were about honesty in data. I found and fixed bugs where rooms vanished after 4pm because the server ran on UTC, rooms showed as free when they were actually unavailable, and outages looked like “nothing coming.” I also hardened security before going public with rate limits, input validation and a strict content security policy, and I kept a log of every plan and change in the repo.\n\nNext I’m polishing the interface based on design reviews (ranking rooms by how long they stay free, better night photos, a fuller laptop layout) and releasing the Buses and Food tabs, which are built and reviewed.",
+    reflections: [
+      {
+        label: "Week 1",
+        text: "My first four designs all felt crowded. I started over and asked, “Where can I study right now?” That made it easier to decide what to put on the first screen.",
+      },
+      {
+        label: "Week 2",
+        text: "I added UW Tacoma. That Sunday, every Seattle library photo disappeared because the libraries were closed. Fixing it taught me to test what the app looks like outside campus hours, too.",
+      },
+      {
+        label: "Final reflection",
+        text: "I learned how easy it is to make old data look current. I changed the bus screen so only live arrivals count down. When all I have is a schedule, I show the arrival time.",
+      },
+    ],
   },
 ];
 
@@ -56,11 +70,15 @@ function artifactCard(a) {
   const built = a.status === "built";
   const inProgress = a.status === "progress";
   const hasReflection = built || inProgress;
+  const sections = a.reflections ?? [{
+    label: hasReflection ? "Reflection" : "Idea",
+    text: hasReflection ? a.reflection : a.idea,
+  }];
   const links = [a.live && linkButton(a.live, "Live site", "primary"), a.code && linkButton(a.code, "GitHub", "ghost")]
     .filter(Boolean)
     .join("");
   return `
-    <article class="artifact${hasReflection ? "" : " artifact--planned"}">
+    <article${a.id ? ` id="${a.id}"` : ""} class="artifact${hasReflection ? "" : " artifact--planned"}">
       <div class="artifact__meta">
         <p class="artifact__num">Artifact ${String(a.number).padStart(2, "0")}</p>
         <p class="artifact__name">${a.name}</p>
@@ -68,8 +86,10 @@ function artifactCard(a) {
       </div>
       <div class="artifact__body">
         <h3 class="card__title">${a.title}</h3>
-        <p class="artifact__label">${hasReflection ? "Reflection" : "Idea"}</p>
-        ${(hasReflection ? a.reflection : a.idea).split("\n\n").map((t) => `<p>${t}</p>`).join("")}
+        ${sections.map(({ label, text }) => `
+          <h4 class="artifact__label">${label}</h4>
+          ${text.split("\n\n").map((t) => `<p>${t}</p>`).join("")}
+        `).join("")}
         ${links && `<div class="card__actions">${links}</div>`}
       </div>
     </article>`;
