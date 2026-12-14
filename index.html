@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=moonshot-weeks">
+  <link rel="stylesheet" href="styles.css?v=project-demos">
 </head>
 <body>
   <a class="skip" href="#work">Skip to the projects</a>
@@ -244,7 +244,7 @@
 
     <section class="classwork" id="tcss490" aria-labelledby="tcss-title" tabindex="-1">
       <h2 id="tcss-title" class="section-title">TCSS 490 artifacts</h2>
-      <p class="classwork__when">Class work · Autumn 2026 &nbsp; <a href="#extra-credit">Jump to extra credit ↓</a></p>
+      <p class="classwork__when">Autumn 2026 · Select a preview to open a project. &nbsp; <a href="#extra-credit">See all six extra credit projects ↓</a></p>
       <div class="artifacts" id="artifact-list"></div>
       <noscript><p class="classwork__nojs">These cards need JavaScript. Turn it on to see the artifacts and their links.</p></noscript>
     </section>
@@ -252,7 +252,7 @@
 
     <section class="classwork" id="extra-credit" aria-labelledby="extra-title" tabindex="-1">
       <h2 class="section-title" id="extra-title">TCSS 490 extra credit</h2>
-      <p class="classwork__when">Anyone can try the demos. Invited reviewers can sign in to GitHub to see the submitted versions.</p>
+      <p class="classwork__when">Anyone can try the demos. The submission repos are private. &nbsp; <a href="#tcss490">Back to the five artifacts ↑</a></p>
       <div class="extra-grid">
         <article class="extra-card" id="ec-cascade">
           <a class="extra-screen" style="--paper:#c5dedc" href="demos/cascade/" target="_blank" rel="noopener" tabindex="-1" aria-label="Cascade demo">
@@ -357,7 +357,14 @@
     <div class="screen__glass"><div class="screen__frame" id="game-frame"></div></div>
   </dialog>
 
-  <script src="cards.js?v=moonshot-weeks"></script>
+  <dialog id="project-demo" class="project-demo" aria-labelledby="demo-name">
+    <header>
+      <h2 id="demo-name"></h2>
+      <a target="_blank" rel="noopener">New tab <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+      <button type="button" aria-label="Close demo" autofocus><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+  </dialog>
+  <script src="cards.js?v=project-demos"></script>
   <script src="main.js"></script>
 </body>
 </html>

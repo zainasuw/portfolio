@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UXAudit · Sample report</title>
+  <meta name="description" content="Explore the original UXAudit report with desktop and phone screenshots and eleven browser checks.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="wordmark" href="../../#artifact-2" target="_top">UXAudit</a>
+      <p class="masthead__tagline">Artifact 2 · Sample report</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+
+    <section id="report" class="report" aria-labelledby="report-title">
+      <header class="report__head">
+        <div>
+          <h2 id="report-title" class="report__title">Zainab Stanikzy · Games and full-stack apps</h2>
+          <p class="report__meta"><a id="report-url" class="report__url" target="_blank" rel="noopener noreferrer" href="https://zainasuw.github.io/portfolio/">https://zainasuw.github.io/portfolio/</a> <span id="report-time"> · 2026-12-14</span></p>
+        </div>
+        <p id="report-notes" class="report__notes">Saved results from the original UXAudit checks on a local copy of my portfolio. Expand a check to see the details.</p>
+      </header>
+
+      <div class="shots">
+        <figure class="shot shot--desktop">
+          <figcaption class="shot__caption">Desktop · 1280 × 800 <a id="full-link" target="_blank" rel="noopener noreferrer" href="desktop.jpg">Enlarge</a></figcaption>
+          <div class="shot__frame"><img id="shot-desktop" alt="Desktop screenshot of the analyzed page" src="desktop.jpg"></div>
+        </figure>
+        <figure class="shot shot--mobile">
+          <figcaption class="shot__caption">Phone · 390 × 844 <a href="mobile.jpg" target="_blank" rel="noopener noreferrer">Enlarge</a></figcaption>
+          <div class="shot__frame shot__frame--phone"><img id="shot-mobile" alt="Mobile screenshot of the analyzed page" src="mobile.jpg"></div>
+        </figure>
+      </div>
+
+      <section class="checks" aria-labelledby="checks-title">
+        <div class="checks__head">
+          <h3 id="checks-title" class="checks__title">Checks</h3>
+          <p id="checks-summary" class="checks__summary">10 passed · 1 not applicable</p>
+        </div>
+        <p class="checks__intro">Open any row to see what the browser measured and how it affects visitors.</p>
+        <ol id="checks" class="checks__list">
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Page title</span><span class="check__line">The page is titled “Zainab Stanikzy · Games and full-stack apps”.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">The title is what browser tabs, bookmarks, search results and screen readers show first. Without it, visitors cannot tell what the page is before reading it.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Add a &lt;title&gt; in &lt;head&gt; that names the page and the site, for example “Pricing – Acme”.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Page language</span><span class="check__line">The document declares its language as “en”.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Screen readers choose pronunciation rules from the declared language, and browsers use it for translation offers and hyphenation.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Add lang to the &lt;html&gt; element, for example &lt;html lang="en"&gt;.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Mobile viewport</span><span class="check__line">A viewport meta tag is present.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Without it, phones render the page at desktop width and shrink it, so text becomes tiny and visitors must pinch-zoom to read anything.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Add &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt; to &lt;head&gt;.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Main heading</span><span class="check__line">The page has exactly one main heading (h1).</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">The h1 tells visitors and assistive technology what the page is about. Zero makes the page harder to orient in; several compete for that role.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Use one h1 that states the page's purpose, and h2–h6 for the sections beneath it.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Heading structure</span><span class="check__line">37 headings form a consistent outline.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Headings are the page's outline. Skipping levels (h2 straight to h4) makes the outline misleading for people who navigate by headings.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Nest headings in order: h1, then h2 for sections, h3 for subsections. Style them with CSS rather than picking a level for its default size.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Image descriptions</span><span class="check__line">All 21 visible images have an alt attribute.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Alt text is what screen readers announce and what shows when an image fails to load. An image with no alt attribute is announced by its file name or skipped entirely.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Give meaningful images a short alt describing their content; give purely decorative images alt="" so they are skipped on purpose.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Buttons and links with names</span><span class="check__line">All 57 visible buttons and links have an accessible name.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">An icon-only button with no name is announced as just “button”, so keyboard and screen-reader users cannot tell what it does.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Add visible text, or aria-label on the control, or alt on the icon inside it.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Descriptive link text</span><span class="check__line">No links rely on generic text such as “click here”.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">People scan links out of context (and screen readers can list them). “Read more” says nothing about the destination.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Make the link text name the destination or the action: “Read the pricing details” instead of “Read more”.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Horizontal scrolling on mobile</span><span class="check__line">At 390px wide the page fits without sideways scrolling.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Sideways scrolling on a phone usually means a fixed-width element or an image wider than the screen; content gets cut off and the layout feels broken.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Find the element wider than the viewport (often an image, table or a fixed width in px) and let it shrink with max-width: 100% or a responsive layout.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--pass">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Pass</span>
+          <span class="check__text"><span class="check__title">Tap target size on mobile</span><span class="check__line">All 15 controls in the first mobile screen are at least 24×24px.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Fingers are imprecise. Controls under about 24px are easy to miss or to tap by accident, especially when several sit close together.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Give links and buttons enough padding to reach at least 24×24px (44×44px is more comfortable) and space them apart.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li>
+        <li class="check check--info">
+      <details class="check__details">
+        <summary class="check__summary">
+          <span class="check__status">Note</span>
+          <span class="check__text"><span class="check__title">Form field labels</span><span class="check__line">No visible form fields were found.</span></span>
+        </summary>
+        <div class="check__body">
+          <p class="check__meaning">Placeholder text disappears while typing and is not read as a label. Fields without a label are hard to fill in correctly and impossible to identify with assistive technology.</p>
+          <p class="check__fix"><strong>What to change.</strong> <span>Pair each field with a &lt;label for="…"&gt;, or wrap the field in its label; use aria-label only when a visible label is impossible.</span></p>
+          <ul class="check__examples"></ul>
+        </div>
+      </details>
+    </li></ol>
+      </section>
+    </section>
+
+
+  </main>
+
+
+
+
+
+
+</body></html>
