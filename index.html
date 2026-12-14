@@ -18,13 +18,14 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=extra-credit">
 </head>
 <body>
   <a class="skip" href="#work">Skip to the projects</a>
 
   <!-- icons -->
   <svg class="defs" aria-hidden="true" focusable="false">
+    <symbol id="i-lock" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.6" y="8.5" width="12.8" height="9.5" rx="2"/><path d="M6 8.5V6a4 4 0 1 1 8 0v2.5M10 12v2.5"/></g></symbol>
     <symbol id="i-play" viewBox="0 0 20 20"><path d="M6.5 4.6v10.8c0 .6.7 1 1.2.7l8.3-5.4a.8.8 0 0 0 0-1.4L7.7 3.9c-.5-.3-1.2.1-1.2.7Z" fill="currentColor"/></symbol>
     <symbol id="i-out" viewBox="0 0 20 20"><path d="M7 4.5h8.5V13M15.2 4.8 4.8 15.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
@@ -242,9 +243,83 @@
 
     <section class="classwork" id="tcss490" aria-labelledby="tcss-title" tabindex="-1">
       <h2 id="tcss-title" class="section-title">TCSS 490 artifacts</h2>
-      <p class="classwork__when">Class work · Autumn 2026</p>
+      <p class="classwork__when">Class work · Autumn 2026 &nbsp; <a href="#extra-credit">Jump to extra credit ↓</a></p>
       <div class="artifacts" id="artifact-list"></div>
       <noscript><p class="classwork__nojs">These cards need JavaScript. Turn it on to see the artifacts and their links.</p></noscript>
+    </section>
+
+
+    <section class="classwork" id="extra-credit" aria-labelledby="extra-title" tabindex="-1">
+      <h2 class="section-title" id="extra-title">TCSS 490 extra credit</h2>
+      <p class="classwork__when">Anyone can try the demos. Invited reviewers can sign in to GitHub to see the submitted versions.</p>
+      <div class="extra-grid">
+        <article class="extra-card" id="ec-cascade">
+          <a class="extra-screen" style="--paper:#c5dedc" href="demos/cascade/" target="_blank" rel="noopener" tabindex="-1" aria-label="Cascade demo">
+            <img src="images/extra-credit/cascade.png" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>Cascade</h3>
+          <p>How long will a neighborhood have water after a power outage? Follow a pump failure and compare three backup plans.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/cascade/" target="_blank" rel="noopener" aria-label="Cascade · Watch demo">Watch demo</a>
+            <a class="button" href="https://github.com/zainasuw/cascade-tcss490" target="_blank" rel="noopener noreferrer" aria-label="Cascade · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+        <article class="extra-card" id="ec-queryscope">
+          <a class="extra-screen" style="--paper:#d7d3ee" href="demos/queryscope/" target="_blank" rel="noopener" tabindex="-1" aria-label="QueryScope demo">
+            <img src="images/extra-credit/queryscope.jpg" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>QueryScope</h3>
+          <p>Compare two PostgreSQL query plans and see why a small change turned a fast query into a slow one.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/queryscope/" target="_blank" rel="noopener" aria-label="QueryScope · Live demo">Live demo</a>
+            <a class="button" href="https://github.com/zainasuw/queryscope-tcss490" target="_blank" rel="noopener noreferrer" aria-label="QueryScope · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+        <article class="extra-card" id="ec-queuepilot">
+          <a class="extra-screen" style="--paper:#ffe3be" href="demos/queuepilot/" target="_blank" rel="noopener" tabindex="-1" aria-label="QueuePilot demo">
+            <img src="images/extra-credit/queuepilot.jpg" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>QueuePilot</h3>
+          <p>Replay the same jobs with different schedules and server counts to see which customers wait the longest.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/queuepilot/" target="_blank" rel="noopener" aria-label="QueuePilot · Live demo">Live demo</a>
+            <a class="button" href="https://github.com/zainasuw/queuepilot-tcss490" target="_blank" rel="noopener noreferrer" aria-label="QueuePilot · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+        <article class="extra-card" id="ec-gardenworld">
+          <a class="extra-screen" style="--paper:#cfe6be" href="demos/gardenworld/" target="_blank" rel="noopener" tabindex="-1" aria-label="GardenWorld demo">
+            <img src="images/extra-credit/gardenworld.jpg" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>GardenWorld</h3>
+          <p>Move the sun across a Seattle backyard and find out which vegetables get enough light to grow.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/gardenworld/" target="_blank" rel="noopener" aria-label="GardenWorld · Live demo">Live demo</a>
+            <a class="button" href="https://github.com/zainasuw/gardenworld-tcss490" target="_blank" rel="noopener noreferrer" aria-label="GardenWorld · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+        <article class="extra-card" id="ec-totro">
+          <a class="extra-screen" style="--paper:#f7d9df" href="demos/totro.html" target="_blank" rel="noopener" tabindex="-1" aria-label="Totro demo">
+            <img src="images/extra-credit/totro.jpg" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>Totro</h3>
+          <p>Explore Seattle activities for young children. Pick a neighborhood to find playrooms, museums and free events.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/totro.html" target="_blank" rel="noopener" aria-label="Totro · Live demo">Live demo</a>
+            <a class="button" href="https://github.com/zainasuw/totro-tcss490" target="_blank" rel="noopener noreferrer" aria-label="Totro · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+        <article class="extra-card" id="ec-packplay">
+          <a class="extra-screen" style="--paper:#f5d4be" href="demos/packplay/" target="_blank" rel="noopener" tabindex="-1" aria-label="PackPlay demo">
+            <img src="images/extra-credit/packplay.jpg" alt="" loading="lazy" width="992" height="620">
+          </a>
+          <h3>PackPlay</h3>
+          <p>Pack a carry-on in 3D, then watch an algorithm rearrange the same eleven items to make room.</p>
+          <div class="card__actions">
+            <a class="button button--primary" href="demos/packplay/" target="_blank" rel="noopener" aria-label="PackPlay · Live demo">Live demo</a>
+            <a class="button" href="https://github.com/zainasuw/packplay-tcss490" target="_blank" rel="noopener noreferrer" aria-label="PackPlay · private submission repository"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Submission repo</a>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="skills" id="skills" aria-labelledby="skills-title" tabindex="-1">

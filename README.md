@@ -15,6 +15,21 @@
 
 The TCSS 490 artifacts load from `cards.js`; adding the next one is a one-entry edit there.
 
+## [TCSS 490 extra credit](https://zainasuw.github.io/portfolio/#extra-credit)
+
+Each project has two destinations. The public demo uses the original project and the private GitHub link opens its course submission. The six links and previews live in `index.html`. Existing numbered reflections still live in `cards.js`.
+
+| Project | Public demo | Original revision | Invited reviewers |
+|---|---|---|---|
+| Cascade | [Captioned video](demos/cascade/) | `f851924` · academic demonstration | [Submission](https://github.com/zainasuw/cascade-tcss490) |
+| QueryScope | [Plan viewer](demos/queryscope/) | `e74cfed` | [Submission](https://github.com/zainasuw/queryscope-tcss490) |
+| QueuePilot | [Queue simulator](demos/queuepilot/) | `b17b3f3` | [Submission](https://github.com/zainasuw/queuepilot-tcss490) |
+| GardenWorld | [Garden planner](demos/gardenworld/) | `8a9b197` · crop sunlight | [Submission](https://github.com/zainasuw/gardenworld-tcss490) |
+| Totro | [Mobile web demo](demos/totro.html) | `5371aee` · saved catalog | [Submission](https://github.com/zainasuw/totro-tcss490) |
+| PackPlay | [3D playground](demos/packplay/) | `69b4c58` · desktop playground | [Submission](https://github.com/zainasuw/packplay-tcss490) |
+
+These are static snapshots. To refresh a demo, build its original web target with a relative Vite base, omit source maps and replace the corresponding folder in `demos/`. Totro uses Expo web export with `experiments.baseUrl` set to `/portfolio/demos/totro` and no backend credentials. Keep the outer `totro.html` page so refreshing the demo works on GitHub Pages.
+
 ## Built with
 
 HTML, CSS and JavaScript, hosted on GitHub Pages. No build step.

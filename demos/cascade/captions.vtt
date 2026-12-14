@@ -1,0 +1,62 @@
+WEBVTT
+
+00:00.000 --> 00:07.000
+CASCADE · Zainab Stanikzy
+How long does the water last when the power fails?
+
+00:07.000 --> 00:13.000
+A new scenario starts with one depot and a repair crew.
+
+00:13.000 --> 00:21.000
+One network connects the substation, pump, tank and roads.
+
+00:21.000 --> 00:29.000
+Add a 5 kW backup at the pump. The editor checks the change.
+
+00:29.000 --> 00:34.000
+Undo restores the original layout and revision.
+
+00:34.000 --> 00:42.000
+A separate program checks the saved run before it can score.
+
+00:42.000 --> 00:50.000
+The substation fails. A blocked bridge forces a detour.
+
+00:50.000 --> 00:59.000
+The pump gets 0 of 5 kW. The tank still holds 30 m³.
+
+00:59.000 --> 01:07.000
+60 m³ ÷ 20 m³ per hour gives three hours of stored supply.
+
+01:07.000 --> 01:14.000
+Half an hour without water leaves 10 m³ of unmet demand.
+
+01:14.000 --> 01:22.000
+The eight-hour run also leaves 1,400 kWh of ordinary demand unserved.
+
+01:22.000 --> 01:32.000
+A four-hour repair doubles the work time. The baseline score is 576.
+
+01:32.000 --> 01:40.000
+Seven yes-or-no choices give 128 combinations. Ninety exceed the budget.
+
+01:40.000 --> 01:49.000
+The minimum is 165.4 with a bypass, generator and faster repair.
+
+01:49.000 --> 01:56.000
+A second check tests the search against the candidate records.
+
+01:56.000 --> 02:02.000
+Score = cost + 8 × unmet water + 0.08 × ordinary energy shortfall.
+
+02:02.000 --> 02:14.000
+The small reserve saves 2 m³. The generator saves 310 kWh.
+
+02:14.000 --> 02:21.000
+The three investments cost 75 of 80 units, leaving 5.
+
+02:21.000 --> 02:28.000
+The new design has its own revision. The old search stays with revision 1.
+
+02:28.000 --> 02:34.000
+A checked result depends on the question you ask.

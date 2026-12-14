@@ -603,3 +603,54 @@ body:has(dialog[open]) { overflow: hidden; } /* the page stays put behind the ga
 .foot { align-items: baseline; }
 .foot__link { display: inline-block; min-height: 0; padding: 13px 6px; margin: -13px -6px; }
 .phone-note { margin: 18px 0 12px; }
+
+/* Public demonstrations and private course submissions */
+#extra-credit:focus { box-shadow: none; }
+.js #extra-credit { scroll-margin-top: 0; }
+.extra-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 22px;
+}
+.extra-card {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 10px 21px;
+  border-radius: 22px;
+  background: var(--liner);
+  box-shadow: 0 1px 2px #17132b12, 0 18px 36px -28px #17132b55;
+  scroll-margin-top: 60px;
+}
+.extra-screen {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1.92;
+  border-radius: 14px;
+  padding: 5% 5% 0;
+  background: var(--paper);
+}
+.extra-screen img {
+  border-radius: 8px;
+  box-shadow: 0 4px 14px #17132b30;
+  width: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .extra-screen img { transition: transform .35s var(--ease); }
+  .extra-screen:hover img { transform: translateY(-4px); }
+}
+.extra-card h3 {
+  margin: 18px 10px 6px;
+  font: 800 29px/1.05 "Bricolage Grotesque", sans-serif;
+  letter-spacing: -.025em;
+}
+.extra-card p {
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0 10px 18px;
+  text-wrap: pretty;
+}
+.extra-card .card__actions { margin: auto 10px 0; }
+.extra-card .button { justify-content: center; padding: 0 12px; }
+.extra-card .button:not(.button--primary)::after { display: none; }
+@media (max-width: 385px) { .extra-card .button { flex: 1 0 100%; } }
