@@ -48,15 +48,28 @@ const artifacts = [
     reflections: [
       {
         label: "Week 1",
-        text: "My first four designs all felt crowded. I started over and asked, “Where can I study right now?” That made it easier to decide what to put on the first screen.",
+        topic: "Finding a study room",
+        text: "My first four designs felt crowded. I kept coming back to “Where can I study right now?” I put available rooms and booking links front and center, then launched HuskyHub.",
       },
       {
         label: "Week 2",
-        text: "I added UW Tacoma. That Sunday, every Seattle library photo disappeared because the libraries were closed. Fixing it taught me to test what the app looks like outside campus hours, too.",
+        topic: "Adding UW Tacoma",
+        text: "I added a campus switcher for Seattle and Tacoma. That Sunday, every Seattle library photo disappeared because the libraries were closed. I fixed the bug and learned to check the app after hours.",
       },
       {
-        label: "Final reflection",
-        text: "I learned how easy it is to make old data look current. I changed the bus screen so only live arrivals count down. When all I have is a schedule, I show the arrival time.",
+        label: "Week 3",
+        topic: "Looking back at bus times",
+        text: "I’d read “3 minutes away” as live tracking. That’s why the bus screen I built earlier shows a clock time for scheduled arrivals and only counts down when the bus is reporting live.",
+      },
+      {
+        label: "Week 4",
+        topic: "Checking room availability",
+        text: "If only half the rooms report back, can I really say they’re all booked? I proposed showing “none confirmed free” instead and added tests for closures and stale data.",
+      },
+      {
+        label: "Week 5",
+        topic: "Final reflection",
+        text: "Writing up HuskyHub for my portfolio made me rethink my first question. Finding a room quickly matters, but would I trust that answer enough to walk across campus?",
       },
     ],
   },
@@ -86,9 +99,11 @@ function artifactCard(a) {
       </div>
       <div class="artifact__body">
         <h3 class="card__title">${a.title}</h3>
-        ${sections.map(({ label, text }) => `
-          <h4 class="artifact__label">${label}</h4>
-          ${text.split("\n\n").map((t) => `<p>${t}</p>`).join("")}
+        ${sections.map(({ label, topic, text }) => `
+          <div class="artifact__entry">
+            <h4 class="artifact__label">${label}${topic ? ` <span>${topic}</span>` : ""}</h4>
+            ${text.split("\n\n").map((t) => `<p>${t}</p>`).join("")}
+          </div>
         `).join("")}
         ${links && `<div class="card__actions">${links}</div>`}
       </div>
