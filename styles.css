@@ -693,6 +693,11 @@ body:has(dialog[open]) { overflow: hidden; } /* the page stays put behind the ga
 .artifact .card__actions { margin: 4px 0 8px; }
 .artifact .button { padding: 0 12px; min-height: 43px; justify-content: center; }
 #moonshot .artifact__preview { background: #dfd6eb; }
+.artifact__video video {
+  display: block; width: 100%; height: auto; aspect-ratio: 1.6;
+  border-radius: 7px; box-shadow: 0 3px 10px #17132b25; background: #f7efe3;
+}
+#moonshot .artifact__video { padding: 12px; }
 #moonshot .artifact__phone { display: none; }
 @media (min-width: 714px) {
   #moonshot .artifact__preview { padding: 16px; }

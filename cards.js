@@ -55,6 +55,9 @@ const artifacts = [
     image: "images/home/huskyhub-now.webp",
     phone: "images/home/huskyhub-phone.webp",
     action: "Open HuskyHub",
+    video: "videos/huskyhub-demo.mp4",
+    videoCaptions: "videos/huskyhub-demo.vtt",
+    videoPoster: "videos/huskyhub-demo-poster.jpg",
     live: "https://huskyhub.app",
     code: "https://github.com/zainasuw/moonshot",
     reflections: [
@@ -99,7 +102,7 @@ function artifactCard(a) {
     label: hasReflection ? "Reflection" : "Idea",
     text: hasReflection ? a.reflection : a.idea,
   }];
-  const links = [a.live && linkButton(a.live, a.action || "Live site", "primary"), a.code && linkButton(a.code, "GitHub", "ghost")]
+  const links = [a.live && linkButton(a.live, a.action || "Live site", "primary"), a.video && linkButton(a.video, "Demo video", "ghost"), a.code && linkButton(a.code, "GitHub", "ghost")]
     .filter(Boolean)
     .join("");
   return `
@@ -110,7 +113,12 @@ function artifactCard(a) {
         <span class="badge${built ? "" : " badge--muted"}">${built ? "Shipped" : inProgress ? "In progress" : "Planned"}</span>
       </div>
       <div class="artifact__body">
-        ${a.image && a.live ? `<a class="artifact__preview" href="${a.live}" target="_blank" rel="noopener" tabindex="-1" aria-label="${a.action}">
+        ${a.video ? `<div class="artifact__preview artifact__video">
+          <video controls playsinline preload="metadata" poster="${a.videoPoster}" width="1920" height="1200" aria-label="${a.title} demo video, with captions">
+            <source src="${a.video}" type="video/mp4">
+            ${a.videoCaptions ? `<track kind="captions" src="${a.videoCaptions}" srclang="en" label="English">` : ""}
+          </video>
+        </div>` : a.image && a.live ? `<a class="artifact__preview" href="${a.live}" target="_blank" rel="noopener" tabindex="-1" aria-label="${a.action}">
           <img src="${a.image}" alt="" loading="lazy" width="1280" height="800">
           ${a.phone ? `<img class="artifact__phone" src="${a.phone}" alt="" loading="lazy" width="560" height="933">` : ""}
         </a>` : ""}
